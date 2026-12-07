@@ -1,0 +1,1112 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.162
+ },
+ {
+  "word": "ship",
+  "start": 0.202,
+  "end": 0.404
+ },
+ {
+  "word": "knocked",
+  "start": 0.444,
+  "end": 0.768
+ },
+ {
+  "word": "out",
+  "start": 0.808,
+  "end": 0.97
+ },
+ {
+  "word": "two",
+  "start": 1.01,
+  "end": 1.172
+ },
+ {
+  "word": "bridge",
+  "start": 1.212,
+  "end": 1.495
+ },
+ {
+  "word": "piers,",
+  "start": 1.535,
+  "end": 1.818
+ },
+ {
+  "word": "and",
+  "start": 1.858,
+  "end": 2.02
+ },
+ {
+  "word": "split",
+  "start": 2.06,
+  "end": 2.303
+ },
+ {
+  "word": "a",
+  "start": 2.343,
+  "end": 2.424
+ },
+ {
+  "word": "city",
+  "start": 2.464,
+  "end": 2.666
+ },
+ {
+  "word": "in",
+  "start": 2.706,
+  "end": 2.827
+ },
+ {
+  "word": "half",
+  "start": 2.867,
+  "end": 3.07
+ },
+ {
+  "word": "for",
+  "start": 3.11,
+  "end": 3.271
+ },
+ {
+  "word": "nearly",
+  "start": 3.311,
+  "end": 3.595
+ },
+ {
+  "word": "three",
+  "start": 3.635,
+  "end": 3.877
+ },
+ {
+  "word": "years.",
+  "start": 3.917,
+  "end": 4.201
+ },
+ {
+  "word": "On",
+  "start": 4.201,
+  "end": 4.328
+ },
+ {
+  "word": "the",
+  "start": 4.368,
+  "end": 4.538
+ },
+ {
+  "word": "fifth",
+  "start": 4.578,
+  "end": 4.834
+ },
+ {
+  "word": "of",
+  "start": 4.874,
+  "end": 5.001
+ },
+ {
+  "word": "January,",
+  "start": 5.041,
+  "end": 5.424
+ },
+ {
+  "word": "nineteen",
+  "start": 5.464,
+  "end": 5.846
+ },
+ {
+  "word": "seventy-five,",
+  "start": 5.886,
+  "end": 6.482
+ },
+ {
+  "word": "Hobart's",
+  "start": 6.522,
+  "end": 6.905
+ },
+ {
+  "word": "Tasman",
+  "start": 6.945,
+  "end": 7.242
+ },
+ {
+  "word": "Bridge",
+  "start": 7.282,
+  "end": 7.58
+ },
+ {
+  "word": "crossed",
+  "start": 7.62,
+  "end": 7.96
+ },
+ {
+  "word": "the",
+  "start": 8.0,
+  "end": 8.17
+ },
+ {
+  "word": "River",
+  "start": 8.21,
+  "end": 8.465
+ },
+ {
+  "word": "Derwent",
+  "start": 8.505,
+  "end": 8.845
+ },
+ {
+  "word": "to",
+  "start": 8.885,
+  "end": 9.013
+ },
+ {
+  "word": "the",
+  "start": 9.053,
+  "end": 9.223
+ },
+ {
+  "word": "eastern",
+  "start": 9.263,
+  "end": 9.603
+ },
+ {
+  "word": "suburbs.",
+  "start": 9.643,
+  "end": 10.026
+ },
+ {
+  "word": "That",
+  "start": 10.026,
+  "end": 10.229
+ },
+ {
+  "word": "Sunday",
+  "start": 10.269,
+  "end": 10.552
+ },
+ {
+  "word": "night,",
+  "start": 10.592,
+  "end": 10.876
+ },
+ {
+  "word": "the",
+  "start": 10.916,
+  "end": 11.078
+ },
+ {
+  "word": "bulk",
+  "start": 11.118,
+  "end": 11.321
+ },
+ {
+  "word": "carrier",
+  "start": 11.361,
+  "end": 11.685
+ },
+ {
+  "word": "Lake",
+  "start": 11.725,
+  "end": 11.928
+ },
+ {
+  "word": "Illawarra",
+  "start": 11.968,
+  "end": 12.373
+ },
+ {
+  "word": "headed",
+  "start": 12.413,
+  "end": 12.696
+ },
+ {
+  "word": "upstream",
+  "start": 12.736,
+  "end": 13.101
+ },
+ {
+  "word": "with",
+  "start": 13.141,
+  "end": 13.344
+ },
+ {
+  "word": "ten",
+  "start": 13.384,
+  "end": 13.546
+ },
+ {
+  "word": "thousand",
+  "start": 13.586,
+  "end": 13.951
+ },
+ {
+  "word": "tonnes",
+  "start": 13.991,
+  "end": 14.274
+ },
+ {
+  "word": "of",
+  "start": 14.314,
+  "end": 14.436
+ },
+ {
+  "word": "zinc",
+  "start": 14.476,
+  "end": 14.679
+ },
+ {
+  "word": "concentrate.",
+  "start": 14.719,
+  "end": 15.245
+ },
+ {
+  "word": "A",
+  "start": 15.245,
+  "end": 15.317
+ },
+ {
+  "word": "strong",
+  "start": 15.357,
+  "end": 15.606
+ },
+ {
+  "word": "tidal",
+  "start": 15.646,
+  "end": 15.86
+ },
+ {
+  "word": "current",
+  "start": 15.9,
+  "end": 16.184
+ },
+ {
+  "word": "pushed",
+  "start": 16.224,
+  "end": 16.474
+ },
+ {
+  "word": "her",
+  "start": 16.514,
+  "end": 16.656
+ },
+ {
+  "word": "off",
+  "start": 16.696,
+  "end": 16.838
+ },
+ {
+  "word": "course,",
+  "start": 16.878,
+  "end": 17.163
+ },
+ {
+  "word": "toward",
+  "start": 17.203,
+  "end": 17.453
+ },
+ {
+  "word": "the",
+  "start": 17.493,
+  "end": 17.635
+ },
+ {
+  "word": "eastern",
+  "start": 17.675,
+  "end": 17.96
+ },
+ {
+  "word": "spans",
+  "start": 18.0,
+  "end": 18.214
+ },
+ {
+  "word": "instead",
+  "start": 18.254,
+  "end": 18.538
+ },
+ {
+  "word": "of",
+  "start": 18.578,
+  "end": 18.685
+ },
+ {
+  "word": "the",
+  "start": 18.725,
+  "end": 18.868
+ },
+ {
+  "word": "main",
+  "start": 18.908,
+  "end": 19.086
+ },
+ {
+  "word": "channel.",
+  "start": 19.126,
+  "end": 19.446
+ },
+ {
+  "word": "At",
+  "start": 19.446,
+  "end": 19.579
+ },
+ {
+  "word": "twenty-seven",
+  "start": 19.619,
+  "end": 20.196
+ },
+ {
+  "word": "minutes",
+  "start": 20.236,
+  "end": 20.591
+ },
+ {
+  "word": "past",
+  "start": 20.631,
+  "end": 20.853
+ },
+ {
+  "word": "nine,",
+  "start": 20.893,
+  "end": 21.16
+ },
+ {
+  "word": "she",
+  "start": 21.2,
+  "end": 21.377
+ },
+ {
+  "word": "struck",
+  "start": 21.417,
+  "end": 21.728
+ },
+ {
+  "word": "pier",
+  "start": 21.768,
+  "end": 21.99
+ },
+ {
+  "word": "nineteen,",
+  "start": 22.03,
+  "end": 22.474
+ },
+ {
+  "word": "then",
+  "start": 22.514,
+  "end": 22.736
+ },
+ {
+  "word": "pier",
+  "start": 22.776,
+  "end": 22.998
+ },
+ {
+  "word": "eighteen.",
+  "start": 23.038,
+  "end": 23.482
+ },
+ {
+  "word": "Three",
+  "start": 23.482,
+  "end": 23.731
+ },
+ {
+  "word": "spans,",
+  "start": 23.771,
+  "end": 24.061
+ },
+ {
+  "word": "a",
+  "start": 24.101,
+  "end": 24.185
+ },
+ {
+  "word": "hundred",
+  "start": 24.225,
+  "end": 24.557
+ },
+ {
+  "word": "and",
+  "start": 24.597,
+  "end": 24.763
+ },
+ {
+  "word": "twenty-seven",
+  "start": 24.803,
+  "end": 25.343
+ },
+ {
+  "word": "metres",
+  "start": 25.383,
+  "end": 25.673
+ },
+ {
+  "word": "of",
+  "start": 25.713,
+  "end": 25.838
+ },
+ {
+  "word": "roadway,",
+  "start": 25.878,
+  "end": 26.252
+ },
+ {
+  "word": "crashed",
+  "start": 26.292,
+  "end": 26.624
+ },
+ {
+  "word": "onto",
+  "start": 26.664,
+  "end": 26.871
+ },
+ {
+  "word": "the",
+  "start": 26.911,
+  "end": 27.078
+ },
+ {
+  "word": "ship",
+  "start": 27.118,
+  "end": 27.325
+ },
+ {
+  "word": "and",
+  "start": 27.365,
+  "end": 27.531
+ },
+ {
+  "word": "into",
+  "start": 27.571,
+  "end": 27.779
+ },
+ {
+  "word": "the",
+  "start": 27.819,
+  "end": 27.985
+ },
+ {
+  "word": "river.",
+  "start": 28.025,
+  "end": 28.316
+ },
+ {
+  "word": "The",
+  "start": 28.316,
+  "end": 28.537
+ },
+ {
+  "word": "Lake",
+  "start": 28.577,
+  "end": 28.853
+ },
+ {
+  "word": "Illawarra",
+  "start": 28.893,
+  "end": 29.446
+ },
+ {
+  "word": "sank",
+  "start": 29.486,
+  "end": 29.762
+ },
+ {
+  "word": "within",
+  "start": 29.802,
+  "end": 30.189
+ },
+ {
+  "word": "minutes.",
+  "start": 30.229,
+  "end": 30.727
+ },
+ {
+  "word": "Seven",
+  "start": 30.727,
+  "end": 31.076
+ },
+ {
+  "word": "of",
+  "start": 31.116,
+  "end": 31.291
+ },
+ {
+  "word": "her",
+  "start": 31.331,
+  "end": 31.564
+ },
+ {
+  "word": "crew",
+  "start": 31.604,
+  "end": 31.895
+ },
+ {
+  "word": "died.",
+  "start": 31.935,
+  "end": 32.284
+ },
+ {
+  "word": "In",
+  "start": 32.284,
+  "end": 32.416
+ },
+ {
+  "word": "the",
+  "start": 32.456,
+  "end": 32.631
+ },
+ {
+  "word": "darkness,",
+  "start": 32.671,
+  "end": 33.109
+ },
+ {
+  "word": "four",
+  "start": 33.149,
+  "end": 33.368
+ },
+ {
+  "word": "cars",
+  "start": 33.408,
+  "end": 33.627
+ },
+ {
+  "word": "drove",
+  "start": 33.667,
+  "end": 33.93
+ },
+ {
+  "word": "into",
+  "start": 33.97,
+  "end": 34.189
+ },
+ {
+  "word": "the",
+  "start": 34.229,
+  "end": 34.404
+ },
+ {
+  "word": "gap,",
+  "start": 34.444,
+  "end": 34.663
+ },
+ {
+  "word": "and",
+  "start": 34.703,
+  "end": 34.878
+ },
+ {
+  "word": "five",
+  "start": 34.918,
+  "end": 35.137
+ },
+ {
+  "word": "motorists",
+  "start": 35.177,
+  "end": 35.615
+ },
+ {
+  "word": "were",
+  "start": 35.655,
+  "end": 35.874
+ },
+ {
+  "word": "killed.",
+  "start": 35.914,
+  "end": 36.265
+ },
+ {
+  "word": "Luckily,",
+  "start": 36.265,
+  "end": 36.59
+ },
+ {
+  "word": "Sunday",
+  "start": 36.63,
+  "end": 36.883
+ },
+ {
+  "word": "traffic",
+  "start": 36.923,
+  "end": 37.213
+ },
+ {
+  "word": "was",
+  "start": 37.253,
+  "end": 37.397
+ },
+ {
+  "word": "light,",
+  "start": 37.437,
+  "end": 37.69
+ },
+ {
+  "word": "and",
+  "start": 37.73,
+  "end": 37.875
+ },
+ {
+  "word": "two",
+  "start": 37.915,
+  "end": 38.06
+ },
+ {
+  "word": "cars",
+  "start": 38.1,
+  "end": 38.28
+ },
+ {
+  "word": "stopped",
+  "start": 38.32,
+  "end": 38.61
+ },
+ {
+  "word": "with",
+  "start": 38.65,
+  "end": 38.831
+ },
+ {
+  "word": "their",
+  "start": 38.871,
+  "end": 39.088
+ },
+ {
+  "word": "front",
+  "start": 39.128,
+  "end": 39.345
+ },
+ {
+  "word": "wheels",
+  "start": 39.385,
+  "end": 39.638
+ },
+ {
+  "word": "over",
+  "start": 39.678,
+  "end": 39.859
+ },
+ {
+  "word": "the",
+  "start": 39.899,
+  "end": 40.043
+ },
+ {
+  "word": "edge.",
+  "start": 40.083,
+  "end": 40.3
+ },
+ {
+  "word": "Unluckily,",
+  "start": 40.3,
+  "end": 40.742
+ },
+ {
+  "word": "twelve",
+  "start": 40.782,
+  "end": 41.064
+ },
+ {
+  "word": "people",
+  "start": 41.104,
+  "end": 41.385
+ },
+ {
+  "word": "never",
+  "start": 41.425,
+  "end": 41.667
+ },
+ {
+  "word": "came",
+  "start": 41.707,
+  "end": 41.908
+ },
+ {
+  "word": "home",
+  "start": 41.948,
+  "end": 42.149
+ },
+ {
+  "word": "that",
+  "start": 42.189,
+  "end": 42.39
+ },
+ {
+  "word": "night.",
+  "start": 42.43,
+  "end": 42.711
+ },
+ {
+  "word": "Think",
+  "start": 42.711,
+  "end": 42.986
+ },
+ {
+  "word": "of",
+  "start": 43.026,
+  "end": 43.164
+ },
+ {
+  "word": "a",
+  "start": 43.204,
+  "end": 43.296
+ },
+ {
+  "word": "long",
+  "start": 43.336,
+  "end": 43.565
+ },
+ {
+  "word": "plank",
+  "start": 43.605,
+  "end": 43.88
+ },
+ {
+  "word": "resting",
+  "start": 43.92,
+  "end": 44.287
+ },
+ {
+  "word": "on",
+  "start": 44.327,
+  "end": 44.464
+ },
+ {
+  "word": "two",
+  "start": 44.504,
+  "end": 44.688
+ },
+ {
+  "word": "stools.",
+  "start": 44.728,
+  "end": 45.095
+ },
+ {
+  "word": "Knock",
+  "start": 45.095,
+  "end": 45.344
+ },
+ {
+  "word": "both",
+  "start": 45.384,
+  "end": 45.592
+ },
+ {
+  "word": "stools",
+  "start": 45.632,
+  "end": 45.922
+ },
+ {
+  "word": "away,",
+  "start": 45.962,
+  "end": 46.212
+ },
+ {
+  "word": "and",
+  "start": 46.252,
+  "end": 46.418
+ },
+ {
+  "word": "nothing",
+  "start": 46.458,
+  "end": 46.79
+ },
+ {
+  "word": "holds",
+  "start": 46.83,
+  "end": 47.079
+ },
+ {
+  "word": "the",
+  "start": 47.119,
+  "end": 47.286
+ },
+ {
+  "word": "plank",
+  "start": 47.326,
+  "end": 47.575
+ },
+ {
+  "word": "up.",
+  "start": 47.615,
+  "end": 47.781
+ },
+ {
+  "word": "Hobart's",
+  "start": 47.781,
+  "end": 48.128
+ },
+ {
+  "word": "eastern",
+  "start": 48.168,
+  "end": 48.477
+ },
+ {
+  "word": "shore",
+  "start": 48.517,
+  "end": 48.748
+ },
+ {
+  "word": "was",
+  "start": 48.788,
+  "end": 48.942
+ },
+ {
+  "word": "cut",
+  "start": 48.982,
+  "end": 49.136
+ },
+ {
+  "word": "off,",
+  "start": 49.176,
+  "end": 49.369
+ },
+ {
+  "word": "facing",
+  "start": 49.409,
+  "end": 49.679
+ },
+ {
+  "word": "a",
+  "start": 49.719,
+  "end": 49.796
+ },
+ {
+  "word": "fifty-kilometre",
+  "start": 49.836,
+  "end": 50.453
+ },
+ {
+  "word": "detour,",
+  "start": 50.493,
+  "end": 50.802
+ },
+ {
+  "word": "while",
+  "start": 50.842,
+  "end": 51.073
+ },
+ {
+  "word": "ferries",
+  "start": 51.113,
+  "end": 51.422
+ },
+ {
+  "word": "carried",
+  "start": 51.462,
+  "end": 51.77
+ },
+ {
+  "word": "thousands",
+  "start": 51.81,
+  "end": 52.196
+ },
+ {
+  "word": "across",
+  "start": 52.236,
+  "end": 52.506
+ },
+ {
+  "word": "the",
+  "start": 52.546,
+  "end": 52.7
+ },
+ {
+  "word": "Derwent",
+  "start": 52.74,
+  "end": 53.049
+ },
+ {
+  "word": "daily.",
+  "start": 53.089,
+  "end": 53.358
+ },
+ {
+  "word": "The",
+  "start": 53.358,
+  "end": 53.523
+ },
+ {
+  "word": "bridge",
+  "start": 53.563,
+  "end": 53.85
+ },
+ {
+  "word": "was",
+  "start": 53.89,
+  "end": 54.054
+ },
+ {
+  "word": "rebuilt",
+  "start": 54.094,
+  "end": 54.423
+ },
+ {
+  "word": "and",
+  "start": 54.463,
+  "end": 54.627
+ },
+ {
+  "word": "reopened",
+  "start": 54.667,
+  "end": 55.036
+ },
+ {
+  "word": "in",
+  "start": 55.076,
+  "end": 55.2
+ },
+ {
+  "word": "October",
+  "start": 55.24,
+  "end": 55.568
+ },
+ {
+  "word": "nineteen",
+  "start": 55.608,
+  "end": 55.977
+ },
+ {
+  "word": "seventy-seven,",
+  "start": 56.017,
+  "end": 56.633
+ },
+ {
+  "word": "with",
+  "start": 56.673,
+  "end": 56.878
+ },
+ {
+  "word": "an",
+  "start": 56.918,
+  "end": 57.042
+ },
+ {
+  "word": "extra",
+  "start": 57.082,
+  "end": 57.328
+ },
+ {
+  "word": "lane.",
+  "start": 57.368,
+  "end": 57.614
+ },
+ {
+  "word": "At",
+  "start": 57.614,
+  "end": 57.757
+ },
+ {
+  "word": "Rosny",
+  "start": 57.797,
+  "end": 58.084
+ },
+ {
+  "word": "Esplanade,",
+  "start": 58.124,
+  "end": 58.649
+ },
+ {
+  "word": "a",
+  "start": 58.689,
+  "end": 58.784
+ },
+ {
+  "word": "memorial",
+  "start": 58.824,
+  "end": 59.254
+ },
+ {
+  "word": "remembers",
+  "start": 59.294,
+  "end": 59.771
+ },
+ {
+  "word": "the",
+  "start": 59.811,
+  "end": 60.002
+ },
+ {
+  "word": "twelve",
+  "start": 60.042,
+  "end": 60.377
+ },
+ {
+  "word": "who",
+  "start": 60.417,
+  "end": 60.607
+ },
+ {
+  "word": "died.",
+  "start": 60.647,
+  "end": 60.934
+ },
+ {
+  "word": "The",
+  "start": 60.934,
+  "end": 61.086
+ },
+ {
+  "word": "bridge",
+  "start": 61.126,
+  "end": 61.391
+ },
+ {
+  "word": "reconnected",
+  "start": 61.431,
+  "end": 61.886
+ },
+ {
+  "word": "the",
+  "start": 61.926,
+  "end": 62.078
+ },
+ {
+  "word": "city,",
+  "start": 62.118,
+  "end": 62.345
+ },
+ {
+  "word": "but",
+  "start": 62.385,
+  "end": 62.537
+ },
+ {
+  "word": "it",
+  "start": 62.577,
+  "end": 62.691
+ },
+ {
+  "word": "still",
+  "start": 62.731,
+  "end": 62.958
+ },
+ {
+  "word": "carries",
+  "start": 62.998,
+  "end": 63.301
+ },
+ {
+  "word": "their",
+  "start": 63.341,
+  "end": 63.569
+ },
+ {
+  "word": "story",
+  "start": 63.609,
+  "end": 63.836
+ },
+ {
+  "word": "across",
+  "start": 63.876,
+  "end": 64.142
+ },
+ {
+  "word": "the",
+  "start": 64.182,
+  "end": 64.334
+ },
+ {
+  "word": "river.",
+  "start": 64.374,
+  "end": 64.639
+ }
+]

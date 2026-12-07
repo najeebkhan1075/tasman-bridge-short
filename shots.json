@@ -1,0 +1,81 @@
+{
+ "duration_s": 64.639,
+ "flash": [
+  126,
+  130
+ ],
+ "fps": 30,
+ "note": "1 hook gap+sunken ship+stopped cars golden, 2 intact bridge day, 3 ship upstream, 4 off course current, 5 strike piers kick 21.417, 6 spans fall, 7 ship sinks rescue boats no people, 8 stopped cars at edge no falling cars, 9 luckily/unluckily car over edge + folk behind, 10 plank stools analogy, 11 ferry + shore queue, 12 rebuilt crane day, 13 Rosny memorial 12 lights, 14 reconnected golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 126
+  },
+  {
+   "id": 2,
+   "a": 126,
+   "b": 301
+  },
+  {
+   "id": 3,
+   "a": 301,
+   "b": 457
+  },
+  {
+   "id": 4,
+   "a": 457,
+   "b": 583
+  },
+  {
+   "id": 5,
+   "a": 583,
+   "b": 704
+  },
+  {
+   "id": 6,
+   "a": 704,
+   "b": 850
+  },
+  {
+   "id": 7,
+   "a": 850,
+   "b": 968
+  },
+  {
+   "id": 8,
+   "a": 968,
+   "b": 1088
+  },
+  {
+   "id": 9,
+   "a": 1088,
+   "b": 1281
+  },
+  {
+   "id": 10,
+   "a": 1281,
+   "b": 1433
+  },
+  {
+   "id": 11,
+   "a": 1433,
+   "b": 1601
+  },
+  {
+   "id": 12,
+   "a": 1601,
+   "b": 1728
+  },
+  {
+   "id": 13,
+   "a": 1728,
+   "b": 1828
+  },
+  {
+   "id": 14,
+   "a": 1828,
+   "b": 1940
+  }
+ ]
+}

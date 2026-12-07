@@ -1,0 +1,126 @@
+{
+ "full_duration": 64.639,
+ "sentence_sum_raw": 69.559457,
+ "scale": 0.9292625731681603,
+ "sentences": [
+  {
+   "sentence": "One ship knocked out two bridge piers, and split a city in half for nearly three years.",
+   "start": 0.0,
+   "end": 4.201,
+   "duration": 4.201,
+   "words": 17
+  },
+  {
+   "sentence": "On the fifth of January, nineteen seventy-five, Hobart's Tasman Bridge crossed the River Derwent to the eastern suburbs.",
+   "start": 4.201,
+   "end": 10.026,
+   "duration": 5.825,
+   "words": 18
+  },
+  {
+   "sentence": "That Sunday night, the bulk carrier Lake Illawarra headed upstream with ten thousand tonnes of zinc concentrate.",
+   "start": 10.026,
+   "end": 15.245,
+   "duration": 5.219,
+   "words": 17
+  },
+  {
+   "sentence": "A strong tidal current pushed her off course, toward the eastern spans instead of the main channel.",
+   "start": 15.245,
+   "end": 19.446,
+   "duration": 4.201,
+   "words": 17
+  },
+  {
+   "sentence": "At twenty-seven minutes past nine, she struck pier nineteen, then pier eighteen.",
+   "start": 19.446,
+   "end": 23.482,
+   "duration": 4.036,
+   "words": 12
+  },
+  {
+   "sentence": "Three spans, a hundred and twenty-seven metres of roadway, crashed onto the ship and into the river.",
+   "start": 23.482,
+   "end": 28.316,
+   "duration": 4.834,
+   "words": 17
+  },
+  {
+   "sentence": "The Lake Illawarra sank within minutes.",
+   "start": 28.316,
+   "end": 30.727,
+   "duration": 2.411,
+   "words": 6
+  },
+  {
+   "sentence": "Seven of her crew died.",
+   "start": 30.727,
+   "end": 32.284,
+   "duration": 1.557,
+   "words": 5
+  },
+  {
+   "sentence": "In the darkness, four cars drove into the gap, and five motorists were killed.",
+   "start": 32.284,
+   "end": 36.265,
+   "duration": 3.98,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, Sunday traffic was light, and two cars stopped with their front wheels over the edge.",
+   "start": 36.265,
+   "end": 40.3,
+   "duration": 4.036,
+   "words": 16
+  },
+  {
+   "sentence": "Unluckily, twelve people never came home that night.",
+   "start": 40.3,
+   "end": 42.711,
+   "duration": 2.411,
+   "words": 8
+  },
+  {
+   "sentence": "Think of a long plank resting on two stools.",
+   "start": 42.711,
+   "end": 45.095,
+   "duration": 2.383,
+   "words": 9
+  },
+  {
+   "sentence": "Knock both stools away, and nothing holds the plank up.",
+   "start": 45.095,
+   "end": 47.781,
+   "duration": 2.686,
+   "words": 10
+  },
+  {
+   "sentence": "Hobart's eastern shore was cut off, facing a fifty-kilometre detour, while ferries carried thousands across the Derwent daily.",
+   "start": 47.781,
+   "end": 53.358,
+   "duration": 5.577,
+   "words": 18
+  },
+  {
+   "sentence": "The bridge was rebuilt and reopened in October nineteen seventy-seven, with an extra lane.",
+   "start": 53.358,
+   "end": 57.614,
+   "duration": 4.256,
+   "words": 14
+  },
+  {
+   "sentence": "At Rosny Esplanade, a memorial remembers the twelve who died.",
+   "start": 57.614,
+   "end": 60.934,
+   "duration": 3.32,
+   "words": 10
+  },
+  {
+   "sentence": "The bridge reconnected the city, but it still carries their story across the river.",
+   "start": 60.934,
+   "end": 64.639,
+   "duration": 3.705,
+   "words": 14
+  }
+ ]
+}
